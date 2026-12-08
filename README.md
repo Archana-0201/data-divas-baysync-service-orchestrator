@@ -2,6 +2,8 @@
 
 BaySync is an event-driven, human-in-the-loop multi-agent scheduler for dealership service departments. It pairs **LLM intake & communications** (Gemini with offline deterministic fallbacks) with a **Google OR-Tools CP-SAT constraint solver** and a **Service Manager override gate**.
 
+**Live demo:** https://data-divas-baysync.onrender.com
+
 ## Architecture
 1. **Intake Agent (`baysync/intake.py`)**: Converts free-text or webhook alerts (`tech_absent`, `part_delay`, `walk_in`, `no_show`) into structured `Event` models.
 2. **Ripple Impact Engine (`baysync/ripple.py`)**: Traverses a NetworkX dependency graph (`bay_sequence`, `tech_sequence`, `part_dependency`) to rank affected jobs (`0–100`).
