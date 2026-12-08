@@ -2,7 +2,8 @@
 
 BaySync is an event-driven, human-in-the-loop multi-agent scheduler for dealership service departments. It pairs **LLM intake & communications** (Gemini with offline deterministic fallbacks) with a **Google OR-Tools CP-SAT constraint solver** and a **Service Manager override gate**.
 
-**Live demo:** https://data-divas-baysync.onrender.com
+- **GitHub repository:** [Archana-0201/data-divas-baysync-service-orchestrator](https://github.com/Archana-0201/data-divas-baysync-service-orchestrator)
+- **Live demo:** [data-divas-baysync.onrender.com](https://data-divas-baysync.onrender.com)
 
 ## Architecture
 1. **Intake Agent (`baysync/intake.py`)**: Converts free-text or webhook alerts (`tech_absent`, `part_delay`, `walk_in`, `no_show`) into structured `Event` models.
