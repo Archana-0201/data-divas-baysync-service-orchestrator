@@ -5,6 +5,24 @@ BaySync is an event-driven, human-in-the-loop multi-agent scheduler for dealersh
 - **GitHub repository:** [Archana-0201/data-divas-baysync-service-orchestrator](https://github.com/Archana-0201/data-divas-baysync-service-orchestrator)
 - **Live demo:** [data-divas-baysync.onrender.com](https://data-divas-baysync.onrender.com)
 
+## Demo screenshots
+
+| Dashboard overview | Approval required |
+| --- | --- |
+| ![BaySync dashboard with the initial schedule](demo-screenshots/01-dashboard-overview.png) | ![Disruption plan awaiting manager approval](demo-screenshots/02-approval-required.png) |
+
+| Plan options | Schedule diff |
+| --- | --- |
+| ![Recommended and alternative schedule options](demo-screenshots/03-plan-options.png) | ![Job-by-job schedule changes](demo-screenshots/04-schedule-diff.png) |
+
+| Ripple impact and drafted messages | Approval controls and audit log |
+| --- | --- |
+| ![Ripple analysis and drafted communications](demo-screenshots/05-ripple-and-messages.png) | ![Manager approval controls and audit history](demo-screenshots/06-approval-and-audit-log.png) |
+
+| Low-risk delay scenario | Updated plan and pending approval |
+| --- | --- |
+| ![Low-risk part-delay scenario and audit log](demo-screenshots/07-low-risk-delay.png) | ![Updated schedule with a plan pending approval](demo-screenshots/08-updated-plan-and-pending-approval.png) |
+
 ## Architecture
 1. **Intake Agent (`baysync/intake.py`)**: Converts free-text or webhook alerts (`tech_absent`, `part_delay`, `walk_in`, `no_show`) into structured `Event` models.
 2. **Ripple Impact Engine (`baysync/ripple.py`)**: Traverses a NetworkX dependency graph (`bay_sequence`, `tech_sequence`, `part_dependency`) to rank affected jobs (`0–100`).
