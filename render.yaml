@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: data-divas-baysync
+    runtime: docker
+    plan: free
+    branch: main
+    healthCheckPath: /health

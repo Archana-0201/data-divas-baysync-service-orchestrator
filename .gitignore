@@ -1,0 +1,35 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+coverage/
+htmlcov/
+
+# Secrets & local state
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+data/*.db
+data/*.sqlite*
+data/shop_state.json
+*.log
+
+# Frontend build & dependencies
+node_modules/
+dist/
+build/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.next/
+.vercel/
+.render/
+
